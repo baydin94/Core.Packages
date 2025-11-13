@@ -9,6 +9,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Core.Application", "Core.Ap
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Core.CrossCuttingConcerns", "Core.CrossCuttingConcerns\Core.CrossCuttingConcerns.csproj", "{2FDF1252-4C04-4F69-8FF0-8B894C3A33F6}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Core.Security", "Core.Security\Core.Security.csproj", "{C4C9ED44-1B4F-465F-9A8B-72FB52146AF6}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,6 +29,10 @@ Global
 		{2FDF1252-4C04-4F69-8FF0-8B894C3A33F6}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{2FDF1252-4C04-4F69-8FF0-8B894C3A33F6}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{2FDF1252-4C04-4F69-8FF0-8B894C3A33F6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C4C9ED44-1B4F-465F-9A8B-72FB52146AF6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C4C9ED44-1B4F-465F-9A8B-72FB52146AF6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C4C9ED44-1B4F-465F-9A8B-72FB52146AF6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C4C9ED44-1B4F-465F-9A8B-72FB52146AF6}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
